@@ -1,0 +1,11 @@
+{
+  "appId": "com.aiteamsix.mobile",
+  "appName": "AI TEAM SIX",
+  "webDir": "www",
+  "server": {
+    "cleartext": false
+  },
+  "ios": {
+    "contentInset": "always"
+  }
+}
