@@ -3,6 +3,7 @@
   "appName": "AI TEAM SIX",
   "webDir": "www",
   "server": {
+    "url": "https://sixteam.app",
     "cleartext": false
   },
   "ios": {
